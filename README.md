@@ -53,25 +53,18 @@ Create Sketch command
 11.	Select Design > Drawing > From Design.
 12.	Choose the drawing type and orientation as Manual and Landscape respectively.
 13.	Place the base view of the bracket on the sheet, add the top and side projected viewsand an isometric view, then add the dimensions.
-OUTPUT:
-![Uploading image.png…]()
-
- 
- 
-
-
-
-
-
-RESULT:
-Thus the given isometric sketch of the bracket is modelled and drafted using the Fusion 360 tool.
-
-
-
 
 ## OUTPUT:
 
+<img width="715" height="612" alt="Screenshot 2026-12-04 040200" src="https://github.com/user-attachments/assets/88fde0d4-c594-48ab-bce8-22545f02371c" />
+
+
+
+<img width="932" height="660" alt="Screenshot 2026-12-04 040016" src="https://github.com/user-attachments/assets/c881e4d0-e109-4338-9e51-f579c0a83a67" />
+
+
+
 ## RESULT:
 
-Thus, the cut section for solid model is created.
+Thus the given isometric sketch of the bracket is modelled and drafted using the Fusion 360 tool.
 
